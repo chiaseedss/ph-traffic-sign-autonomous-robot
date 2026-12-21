@@ -1,0 +1,11 @@
+path: C:\Users\Olivares\Downloads\philippine_traffic_sign_image_prototype\merged_5class
+train: train/images
+val: val/images
+test: test/images
+nc: 5
+names:
+  0: STOP
+  1: NO_ENTRY
+  2: PEDESTRIAN_CROSSING
+  3: TURN_LEFT
+  4: TURN_RIGHT
