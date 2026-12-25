@@ -6,6 +6,9 @@
 
 **Demonstration Video:** [Watch on Google Drive](https://drive.google.com/file/d/1ZQhmg5EYZ8TE0tfnPIdYO3SRSBxAG0Rh/view?usp=sharing)
 
+**Datasets:** [Training/Val/Test (Roboflow Universe)](https://universe.roboflow.com/tischias-workspace/ph-traffic-sign-recognition) · [Unseen Holdout Set (Roboflow Universe)](https://universe.roboflow.com/tischias-workspace/unseen-ph-traffic-signs)
+
+
 ---
 
 ## Overview
